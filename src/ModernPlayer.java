@@ -1,0 +1,3 @@
+interface ModernPlayer {
+    void playMusic();
+}
